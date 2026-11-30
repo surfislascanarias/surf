@@ -1,6 +1,6 @@
 {
   "updated": "2026-10-08",
-  "brand": {"name":"Surf Islas Canarias","instagram":"https://www.instagram.com/surfislascanarias/","facebook":"https://www.facebook.com/surfcanaria","tiktok":"https://www.tiktok.com/@surfislascanarias","domain":"surfislascanarias.com"},
+  "brand": {"name":"Surf Islas Canarias","instagram":"https://www.instagram.com/surfislascanarias/","facebook":"https://www.facebook.com/surfcanaria","tiktok":"https://www.tiktok.com/@surfislascanarias","domain":"www.surfislascanarias.com"},
   "islands": [
     {"id":"gran-canaria","name":"Gran Canaria","legacy":"gran-canaria","image":"gran-canaria.webp","title":"Ciudad, costa y olas con carácter.","text":"La vida de Las Canteras y los fondos volcánicos de El Confital conviven con el bodyboard de Gáldar y el windsurf de Pozo Izquierdo.","lat":28.10,"lon":-15.55},
     {"id":"tenerife","name":"Tenerife","legacy":"tenerife","image":"tenerife.webp","title":"Del norte atlántico al viento del sur.","text":"Las Américas, El Socorro y El Médano muestran distintas formas de vivir el mar: surf sobre fondo volcánico, playas abiertas y deportes de viento.","lat":28.30,"lon":-16.56},

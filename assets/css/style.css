@@ -16,3 +16,6 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
 h1,h2,h3{overflow-wrap:break-word}.hero{height:auto;min-height:640px;max-height:none}.hero-content{padding-block:85px 110px}@media(max-width:700px){.hero{height:auto;min-height:590px}.hero-content{padding-block:55px 95px}.header-inner{flex-wrap:wrap;padding-block:12px}.site-menu a{overflow-wrap:anywhere}}
+
+/* El formulario no permite entrada hasta instalar el manejador local. */
+#contact-fields{border:0;padding:0;margin:0;min-width:0;display:grid;gap:16px}
