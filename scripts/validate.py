@@ -11,7 +11,8 @@ class Parser(HTMLParser):
 def parse(path):
     parser=Parser();parser.feed(path.read_text(encoding='utf-8'));return parser
 errors=[]
-pages=[p for p in ROOT.rglob('*.html') if 'legacy' not in p.relative_to(ROOT).parts]
+placeholders={'assets/vendor/leaflet/images/index.html','scripts/index.html','spots/index.html'}
+pages=[p for p in ROOT.rglob('*.html') if 'legacy' not in p.relative_to(ROOT).parts and not (p.relative_to(ROOT).as_posix() in placeholders and p.stat().st_size<=1)]
 cache={p.resolve():parse(p) for p in pages}
 for page in pages:
     nodes=cache[page.resolve()].nodes
